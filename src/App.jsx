@@ -12,8 +12,8 @@ export default function App() {
             Spinny <span>Wheels</span>
           </h1>
           <p className="tagline">
-            Premium car care, delivered to your parking spot — no drive-in,
-            no queue, no wasted Sunday morning.
+            Premium car care, Delivered to your parking spot — No drive-in,
+            No queue, No wasted Sunday morning.
           </p>
           <div className="buttons">
             <a className="btn btn-ghost" href="tel:8489647461">
@@ -111,7 +111,7 @@ export default function App() {
 
       {/* ---------- PACKAGES ---------- */}
       <section className="packages">
-        <h2 className="section-title">Su plans</h2>
+        <h2 className="section-title">Subscription plans</h2>
         <p className="section-sub">
           Pick a tier, then choose how long you want us looking after the car.
         </p>
@@ -119,30 +119,42 @@ export default function App() {
           <div className="plan-card plan-premium">
             <div className="plan-head">
               <h3>Premium Wash</h3>
-              <span className="plan-note">Foam wash + polish + interior</span>
+              <span className="plan-note">premium (Polishing,foam,wax,Interior cleaning)</span>
             </div>
             <div className="plan-row">
               <span>1 month</span>
+              <span>(5+1 Wash)</span>
               <span className="price">₹2,999</span>
+              
             </div>
+            <h5>validity:up to 45 days</h5>
             <div className="plan-row">
-              <span>2 months</span>
+              <span>2 months</span> 
+              
+              (1 Ceramic Coating <br /> 12+1 wash)
               <span className="price">₹5,999</span>
             </div>
+            <h5>validity:up to 80 days</h5>
           </div>
+          
+          
           <div className="plan-card plan-normal">
             <div className="plan-head">
               <h3>Normal Wash</h3>
-              <span className="plan-note">Exterior foam wash &amp; dry</span>
+              <span className="plan-note">(Polishing,foam,wax)</span>
             </div>
             <div className="plan-row">
               <span>1 month</span>
+              <span>(5+1 wash <br /> premium foam,wax) <br />(basic Interior wash)</span>
               <span className="price">₹2,299</span>
             </div>
+            <h5>validity:up to 45 days</h5>
             <div className="plan-row">
               <span>2 months</span>
+              <span>(1 Ceramic Coating <br />12+1 wash<br />premium foam wash)</span>
               <span className="price">₹4,999</span>
             </div>
+            <h5>validity:up to 80 days</h5>
           </div>
         </div>
       </section>
