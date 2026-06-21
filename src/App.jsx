@@ -111,7 +111,7 @@ export default function App() {
 
       {/* ---------- PACKAGES ---------- */}
       <section className="packages">
-        <h2 className="section-title">Su plans</h2>
+        <h2 className="section-title">Subscription plans</h2>
         <p className="section-sub">
           Pick a tier, then choose how long you want us looking after the car.
         </p>
