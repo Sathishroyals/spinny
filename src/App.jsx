@@ -119,7 +119,7 @@ export default function App() {
           <div className="plan-card plan-premium">
             <div className="plan-head">
               <h3>Premium Wash</h3>
-              <span className="plan-note">Foam wash + polish + interior</span>
+              <span className="plan-note">premium (Polishing,foam,wax,Interior cleaning)</span>
             </div>
             <div className="plan-row">
               <span>1 month</span>
@@ -133,7 +133,7 @@ export default function App() {
           <div className="plan-card plan-normal">
             <div className="plan-head">
               <h3>Normal Wash</h3>
-              <span className="plan-note">premium (Polishing,foam,wax,Interior cleaning)</span>
+              <span className="plan-note">sat</span>
             </div>
             <div className="plan-row">
               <span>1 month</span>
