@@ -35,10 +35,10 @@ body {
   text-align: center;
   background: radial-gradient(
       circle at 20% -10%,
-      rgba(140, 42, 17, 0.45),
+      rgba(8, 7, 7, 0.45),
       transparent 55%
     ),
-    linear-gradient(180deg, #5e1786 0%, #0c2733 100%);
+    linear-gradient(180deg, #455e45 0%, #058dc7 100%);
   overflow: hidden;
 }
 
